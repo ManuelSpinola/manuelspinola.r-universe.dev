@@ -1,4 +1,10 @@
-{
-  "ManuelSpinola/h3sdm": {},
-  "ManuelSpinola/paisaje": {}
-}
+[
+  {
+    "package": "h3sdm",
+    "url": "https://github.com/ManuelSpinola/h3sdm"
+  },
+  {
+    "package": "paisaje",
+    "url": "https://github.com/ManuelSpinola/paisaje"
+  }
+]
